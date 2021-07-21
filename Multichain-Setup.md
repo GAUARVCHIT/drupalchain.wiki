@@ -1,2 +1,7 @@
 ## Create and launch a MultiChain Blockchain
 If you do not yet have a chain to work with, Download MultiChain to install MultiChain and create a chain named chain1 as follows:
+
+`
+multichain-util create chain1
+multichaind chain1 -daemon
+`
