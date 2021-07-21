@@ -7,5 +7,5 @@ __Drupal Chain__ is a Drupal 8 module to connect _Drupal_ Webpage with _Multicha
 * [drupalchain](https://github.com/GAUARVCHIT/drupalchain/wiki/DrupalChain-Module-Setup) custom module
 
 #### Current Features ####
-* Display detailed information about Multichain running on server.
-* Sending and Receiving assets form one account to another.
+* Displays detailed information about Multichain blockchain on Drupal Web Page.
+* Sending and Receiving assets form one account to another securely.
