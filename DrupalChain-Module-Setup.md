@@ -22,3 +22,4 @@ you can look into _commandline console_ for this value. Usually it is default-rp
 username and password for RPC from multichain.conf file. For more info look into [multichain-web-demo](https://github.com/MultiChain/multichain-web-demo)
 
 __**Step 3:**__ Edit 106th and 114th line of [SendAssetController.pnp](https://github.com/GAUARVCHIT/DrupalChain/blob/main/src/Controller/SendAssetController.php) and [SendAssetForm.php](https://github.com/GAUARVCHIT/DrupalChain/blob/main/src/Form/SendAssetForm.php) respectively with path of _config.txt_ inside function 'file_get_contents'.
+
