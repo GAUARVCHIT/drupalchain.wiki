@@ -1,8 +1,8 @@
 ****Steps**** to setup DrupalChain Module
 
-__**Step 1**:__ Clone the repository in folder named as _drupalchain_
+__**Step 1:**__ Clone the repository in folder named as _drupalchain_
 
-__Step 2:__ Edit _config.txt_ file of cloned module with the credentials of your Multichain.
+__**Step 2:**__ Edit _config.txt_ file of cloned module with the credentials of your Multichain.
 > default.name=XXXXX
 
 chain name of your block chain. I have setup my chain name as chain1
@@ -21,4 +21,4 @@ you can look into _commandline console_ for this value. Usually it is default-rp
 
 username and password for RPC from multichain.conf file. For more info look into [multichain-web-demo](https://github.com/MultiChain/multichain-web-demo)
 
-__Step 3:__ Edit 106th and 114th line of [SendAssetController.pnp](https://github.com/GAUARVCHIT/DrupalChain/blob/main/src/Controller/SendAssetController.php) and [SendAssetForm.php](https://github.com/GAUARVCHIT/DrupalChain/blob/main/src/Form/SendAssetForm.php) respectively with path of _config.txt_ inside function 'file_get_contents'.
+__**Step 3:**__ Edit 106th and 114th line of [SendAssetController.pnp](https://github.com/GAUARVCHIT/DrupalChain/blob/main/src/Controller/SendAssetController.php) and [SendAssetForm.php](https://github.com/GAUARVCHIT/DrupalChain/blob/main/src/Form/SendAssetForm.php) respectively with path of _config.txt_ inside function 'file_get_contents'.
