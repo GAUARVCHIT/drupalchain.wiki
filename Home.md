@@ -1,1 +1,1 @@
-Welcome to the DrupalChain wiki!
+__Drupal Chain__ is a Drupal 8 module to connect __Drupal__ Webpage with multichain.
