@@ -4,5 +4,6 @@ If you do not yet have a chain to work with, [Download MultiChain](https://www.m
 `multichain-util create chain1`
 `multichaind chain1 -daemon`
 
-If you want to stop the server then run
+If you want to stop the server then run command:
+
 `multichain-cli chain1 stop`
