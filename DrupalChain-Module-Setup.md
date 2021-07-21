@@ -11,3 +11,12 @@ chain name of your block chain. I have setup my chain name as chain1
 
 if your blockchain is running local machine put _127.0.0.1_
 for remote server you can look into _commandline console_ for this value
+
+>default.rpcport=XXXX
+
+you can look into _commandline console_ for this value. Usually it is default-rpc-port from params.dat file
+
+>default.rpcuser=XXXXXXXXXXX
+>default.rpcpassword=XXXXXXXXXXXXXXXXXXXXXX
+
+username and password for RPC from multichain.conf file
