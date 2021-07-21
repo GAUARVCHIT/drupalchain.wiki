@@ -4,3 +4,6 @@ If you do not yet have a chain to work with, Download MultiChain to install Mult
 >multichain-util create chain1
 
 >multichaind chain1 -daemon
+
+If you want to stop the server then run
+>multichain-cli chain1 stop
