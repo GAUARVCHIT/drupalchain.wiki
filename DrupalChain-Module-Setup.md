@@ -1,6 +1,6 @@
 ****Steps**** to setup DrupalChain Module
 
-__**Step 1:**__ Clone the repository in folder named as _drupalchain_
+__**Step 1:**__ Clone the repository in folder named as _drupalchain_. Please be sure these GitHub files are placed in proper hierarchy 
 
 __**Step 2:**__ Edit _config.txt_ file of cloned module with the credentials of your Multichain.
 > default.name=XXXXX
