@@ -19,4 +19,4 @@ you can look into _commandline console_ for this value. Usually it is default-rp
 >default.rpcuser=XXXXXXXXXXX
 >default.rpcpassword=XXXXXXXXXXXXXXXXXXXXXX
 
-username and password for RPC from multichain.conf file
+username and password for RPC from multichain.conf file. For more info look into [multichain-web-demo](https://github.com/MultiChain/multichain-web-demo)
