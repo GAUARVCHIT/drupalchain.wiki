@@ -1,1 +1,1 @@
-__Drupal Chain__ is a Drupal 8 module to connect __Drupal__ Webpage with multichain.
+__Drupal Chain__ is a Drupal 8 module to connect _Drupal_ Webpage with _Multichain_ Blockchain.
