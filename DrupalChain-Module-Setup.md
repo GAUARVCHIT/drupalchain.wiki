@@ -21,7 +21,7 @@ you can look into _commandline console_ for this value. Usually it is default-rp
 
 username and password for RPC from _multichain.conf_ file. For more info look into [multichain-web-demo](https://github.com/MultiChain/multichain-web-demo)
 
-__**Step 3:**__ Edit 106th and 114th line of [SendAssetController.php](https://github.com/GAUARVCHIT/DrupalChain/blob/main/src/Controller/SendAssetController.php) and [SendAssetForm.php](https://github.com/GAUARVCHIT/DrupalChain/blob/main/src/Form/SendAssetForm.php) respectively with path of _config.txt_ inside function 'file_get_contents'.
+__**Step 3:**__ Edit 106th, 114th, 103th, 99th line of [SendAssetController.php](https://github.com/GAUARVCHIT/DrupalChain/blob/main/src/Controller/SendAssetController.php), [SendAssetForm.php](https://github.com/GAUARVCHIT/DrupalChain/blob/main/src/Form/SendAssetForm.php), [PatientInfoWebformHandler.php](https://github.com/GAUARVCHIT/drupalchain/blob/main/src/Plugin/WebformHandler/PatientInfoWebformHandler.php), [DiseaseStreamWebformHandler.php](https://github.com/GAUARVCHIT/drupalchain/blob/main/src/Plugin/WebformHandler/DiseaseStreamWebformHandler.php) respectively with path of _config.txt_ inside function 'file_get_contents'.
 
 __**Step 4:**__ Now install the module.
 ***
