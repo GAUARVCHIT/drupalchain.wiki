@@ -1,4 +1,4 @@
-__Drupal Chain__ is a Drupal 8 module to connect _Drupal_ Webpage with _Multichain_ Blockchain.
+__Drupal Chain__ is a Drupal 8 module to connect _Drupal_ Webpage with _Multichain_ Blockchain. Webform Module is facilitating data transfer from webform backend to Multichain Server. Data is published to predefined streams.
 
 #### Installation ####
 * Drupal 8.x
