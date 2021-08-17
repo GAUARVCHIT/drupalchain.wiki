@@ -1,4 +1,4 @@
-__Drupal Chain__ is a Drupal 8 module to connect _Drupal_ Webpage with _Multichain_ Blockchain. Webform Module is facilitating data transfer from webform backend to Multichain Server. Data is published to predefined streams.
+__DrupalChain__ module connects Drupal Webform to Multichain Blockchain. This module facilitates asset transfer, publishes items to Multichain data streams. These module’s functionalities are achieved through custom webform handlers, plugins and controllers. Custom Webform handlers extends Drupal Webform backend functionality like sending email, sending data to remote database, etc. Here, Webform handler is handling asset transfer and data streams in the backend. In the backend, these handlers receive webform’s submitted data, organizes it and makes JSON-RPC request to Multichain server. It displays transection id, if transection has gone through. 
 
 #### Installation ####
 * Drupal 8.x
